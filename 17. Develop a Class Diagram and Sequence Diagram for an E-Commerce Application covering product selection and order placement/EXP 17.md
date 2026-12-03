@@ -90,3 +90,7 @@ A class diagram with 10 classes and a sequence diagram showing product selection
 Thus we drew the class diagram and sequence diagram for an E-Commerce Application using StarUML.
 
 > **Easy to remember:** Class diagram = **what the system is made of**. Sequence diagram = **what happens, step by step**. Cart ◆ CartItem (die together), Category ◇ Product (lives alone).
+
+---
+
+**Ready-Made StarUML File:** Open **StarUML** → **File → Open...** and select `ECommerce_Application.mdj` in this folder. Double-click **Class Diagram** (under *Class Model*) or **Sequence Diagram** (under *Sequence Model → Product Selection & Order Placement*) in **Model Explorer** to switch tabs, then export each via **File → Export Diagram As → PNG**.
