@@ -1,0 +1,218 @@
+<mxfile host="app.diagrams.net" agent="Antigravity" version="24.7.0">
+  <diagram id="exp3-usecase" name="Use Case Diagram">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="uc_title" value="ATM Management System — Use Case Diagram" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="420" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- System Boundary -->
+        <mxCell id="uc_boundary" value="ATM System" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=center;fontStyle=1;fontSize=13;fillColor=none;strokeColor=#666666;spacingTop=8;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="200" y="60" width="480" height="580" as="geometry" />
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="act_customer" value="Customer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#333333;fillColor=#ffffff;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="70" y="300" width="36" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act_bank" value="Bank Server" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#333333;fillColor=#ffffff;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="760" y="340" width="36" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act_tech" value="Technician" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#333333;fillColor=#ffffff;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="760" y="535" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- 9 Use Cases inside ATM System -->
+        <mxCell id="uc_insert" value="Insert Card" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="245" y="108" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_withdraw" value="Withdraw Cash" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="245" y="193" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_deposit" value="Deposit Cash" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="245" y="278" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_balance" value="Balance Enquiry" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="245" y="363" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_transfer" value="Fund Transfer" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="245" y="448" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_pin" value="Change PIN" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="245" y="533" width="150" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_receipt" value="Print Receipt" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="495" y="155" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_auth" value="Authenticate PIN" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="495" y="349" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_refill" value="Refill Cash" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="495" y="544" width="150" height="52" as="geometry" />
+        </mxCell>
+
+        <!-- Actor Associations -->
+        <mxCell id="ua_c1" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_customer" target="uc_insert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_c2" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_customer" target="uc_withdraw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_c3" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_customer" target="uc_deposit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_c4" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=1;exitY=0.55;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_customer" target="uc_balance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_c5" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_customer" target="uc_transfer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_c6" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_customer" target="uc_pin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_bank" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_bank" target="uc_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ua_tech" style="endArrow=none;html=1;strokeColor=#666666;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="act_tech" target="uc_refill">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- <<include>> Relationships (Base -> Authenticate PIN) -->
+        <mxCell id="inc_1" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="dashed=1;endArrow=open;endSize=8;html=1;strokeColor=#666666;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.65;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_withdraw" target="uc_auth">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc_2" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="dashed=1;endArrow=open;endSize=8;html=1;strokeColor=#666666;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.4;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_deposit" target="uc_auth">
+          <mxGeometry x="-0.15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc_3" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="dashed=1;endArrow=open;endSize=8;html=1;strokeColor=#666666;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_balance" target="uc_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_4" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="dashed=1;endArrow=open;endSize=8;html=1;strokeColor=#666666;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.65;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_transfer" target="uc_auth">
+          <mxGeometry x="-0.15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc_5" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="dashed=1;endArrow=open;endSize=8;html=1;strokeColor=#666666;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_pin" target="uc_auth">
+          <mxGeometry x="-0.25" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- <<extend>> Relationship (Print Receipt -> Withdraw Cash) -->
+        <mxCell id="ext_1" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" style="dashed=1;endArrow=open;endSize=8;html=1;strokeColor=#666666;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_receipt" target="uc_withdraw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="exp3-sequence" name="Sequence Diagram">
+    <mxGraphModel dx="1000" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="sq_title" value="ATM Management System — Sequence Diagram (Withdraw Cash)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="520" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- 6 Lifelines -->
+        <mxCell id="life_cust" value=":Customer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="110" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="life_atm" value=":ATM" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="190" y="60" width="110" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="life_card" value=":CardReader" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="340" y="60" width="110" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="life_bank" value=":BankServer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="490" y="60" width="110" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="life_acct" value=":Account" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="640" y="60" width="110" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="life_disp" value=":CashDispenser" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;size=40;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="790" y="60" width="110" height="700" as="geometry" />
+        </mxCell>
+
+        <!-- Combined Fragment: alt [balance >= amount] / [else] -->
+        <mxCell id="alt_frame" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=24;fillColor=none;strokeColor=#4d4d4d;fontStyle=1;fontSize=11;fontColor=#1a1a1a;" vertex="1" parent="1">
+          <mxGeometry x="180" y="472" width="560" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_guard_1" value="[balance &amp;ge; amount]" style="text;html=1;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="236" y="475" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_div" value="" style="endArrow=none;dashed=1;html=1;dashPattern=6 4;strokeColor=#4d4d4d;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="574" as="sourcePoint" />
+            <mxPoint x="740" y="574" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_guard_2" value="[else]" style="text;html=1;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="188" y="576" width="46" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- 16 Messages -->
+        <mxCell id="m1" value="1: insertCard()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.1;exitDx=0;exitDy=0;entryX=0.5;entryY=0.1;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_cust" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="2: readCard()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.15;exitDx=0;exitDy=0;entryX=0.5;entryY=0.15;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_atm" target="life_card">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" value="3: cardNo" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.2;exitDx=0;exitDy=0;entryX=0.5;entryY=0.2;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_card" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" value="4: requestPIN()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_atm" target="life_cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" value="5: enterPIN()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.3;exitDx=0;exitDy=0;entryX=0.5;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_cust" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" value="6: verifyPIN()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.35;exitDx=0;exitDy=0;entryX=0.5;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_atm" target="life_bank">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m7" value="7: PIN valid" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.4;exitDx=0;exitDy=0;entryX=0.5;entryY=0.4;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_bank" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m8" value="8: withdraw(amt)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.45;exitDx=0;exitDy=0;entryX=0.5;entryY=0.45;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_cust" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m9" value="9: withdraw(amt)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_atm" target="life_bank">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m10" value="10: checkBalance()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.55;exitDx=0;exitDy=0;entryX=0.5;entryY=0.55;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_bank" target="life_acct">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m11" value="11: debit OK" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.65;exitDx=0;exitDy=0;entryX=0.5;entryY=0.65;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_acct" target="life_bank">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m12" value="12: success" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.7;exitDx=0;exitDy=0;entryX=0.5;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_bank" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m13" value="13: no funds" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.79;exitDx=0;exitDy=0;entryX=0.5;entryY=0.79;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_bank" target="life_atm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m14" value="14: dispense(amt)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.85;exitDx=0;exitDy=0;entryX=0.5;entryY=0.85;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_atm" target="life_disp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m15" value="15: cash" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.9;exitDx=0;exitDy=0;entryX=0.5;entryY=0.9;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_disp" target="life_cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m16" value="16: ejectCard()" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;curved=0;rounded=0;strokeColor=#4d4d4d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.95;exitDx=0;exitDy=0;entryX=0.5;entryY=0.95;entryDx=0;entryDy=0;" edge="1" parent="1" source="life_atm" target="life_cust">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
