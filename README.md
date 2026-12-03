@@ -1,0 +1,1 @@
+This repository contains 20 Software Engineering practical experiments. The provided files give simple ideas and guidelines on how to perform each experiment. You can follow them and complete the experiments accordingly.
