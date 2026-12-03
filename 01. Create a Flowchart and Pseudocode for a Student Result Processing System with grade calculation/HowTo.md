@@ -150,3 +150,8 @@ END
    A loop eliminates repetitive blocks, simplifies validation, and scales easily if the number of subjects changes.
 7. **What shape marks the beginning and end of a flowchart?**  
    The **Terminator** (oval/rounded rectangle) labeled `Start` and `Stop`.
+
+---
+
+**Ready-Made Draw.io File:** Open **[app.diagrams.net](https://app.diagrams.net)** → **Open Existing Diagram** (or **File → Open from → Device**) and select `Student_Result.drawio` in this folder to view or edit the complete flowchart. Export it via **File → Export as → PNG** for your journal printout.  
+**Ready-Made StarUML File:** Open **StarUML** → **File → Open...** and select `Student_Result.mdj` in this folder to view or edit the flowchart, then export via **File → Export Diagram As → PNG**.
