@@ -111,3 +111,7 @@
    Format: `As a <role>, I want <feature> so that <benefit>.` Acceptance criteria define testable conditions that verify when the story is truly complete.
 7. **Why use the Fibonacci scale (`1, 2, 3, 5, 8, 13`) for story points?**  
    Larger gaps between higher numbers reflect greater uncertainty in estimating big tasks, preventing false precision.
+
+---
+
+**Visual Step-by-Step Guide:** See `EXP2_Jira_Backlog_Guide.pdf` in this folder for highlighted Jira Cloud screen mockups and numbered click-by-click steps for all 8 stages.
