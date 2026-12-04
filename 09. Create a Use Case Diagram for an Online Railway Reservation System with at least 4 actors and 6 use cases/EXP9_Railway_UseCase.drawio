@@ -1,0 +1,96 @@
+<mxfile host="app.diagrams.net" modified="2026-12-04T05:32:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="exp9-railway-usecase" name="Online Railway Reservation - Use Case Diagram">
+    <mxGraphModel dx="1100" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="&lt;b style=&quot;font-size:16px;&quot;&gt;Use Case Diagram - Online Railway Reservation System&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="960" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- System Boundary -->
+        <mxCell id="systemBoundary" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="250" y="68" width="540" height="525" as="geometry" />
+        </mxCell>
+        <mxCell id="systemTitle" value="&lt;b style=&quot;font-size:13px;&quot;&gt;Online Railway Reservation System&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="75" width="540" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- 4 Actors (Black and White) -->
+        <mxCell id="actorPassenger" value="&lt;b&gt;Passenger&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="95" y="195" width="36" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="actorAdmin" value="&lt;b&gt;Railway Admin&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="95" y="490" width="36" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="actorPayment" value="&lt;b&gt;Payment Gateway&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="895" y="180" width="36" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="actorTte" value="&lt;b&gt;Ticket Checker (TTE)&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="895" y="395" width="36" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- 7 Use Cases (Black and White Ovals) -->
+        <mxCell id="ucSearch" value="Search Trains" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="290" y="115" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ucBook" value="Book Ticket" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="290" y="198" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ucPay" value="Make Payment" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="580" y="198" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ucCancel" value="Cancel Ticket" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="290" y="282" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ucPnr" value="Check PNR Status" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="415" y="366" width="185" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ucVerify" value="Verify Ticket" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="565" y="446" width="175" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="ucManage" value="Manage Trains &amp;amp; Schedules" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="290" y="516" width="215" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- Associations (Solid Black Lines, No Arrows) -->
+        <mxCell id="assoc1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorPassenger" target="ucSearch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc2" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorPassenger" target="ucBook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc3" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorPassenger" target="ucCancel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc4" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorPassenger" target="ucPnr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc5" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorAdmin" target="ucManage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc6" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorPayment" target="ucPay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc7" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorTte" target="ucPnr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc8" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" parent="1" source="actorTte" target="ucVerify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Include Relationship (Dashed Black Line with Open Arrow) -->
+        <mxCell id="incBookPay" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ucBook" target="ucPay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Simple Legend (Black and White) -->
+        <mxCell id="legend" value="&lt;div style=&quot;text-align:center;font-size:11.5px;&quot;&gt;&lt;b&gt;Legend:&lt;/b&gt; &amp;nbsp; Stick Figure = Actor &amp;nbsp;|&amp;nbsp; Oval = Use Case &amp;nbsp;|&amp;nbsp; Box = System Boundary &amp;nbsp;|&amp;nbsp; Solid Line = Association &amp;nbsp;|&amp;nbsp; Dashed Arrow («include») = Mandatory Included Use Case&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="618" width="920" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
