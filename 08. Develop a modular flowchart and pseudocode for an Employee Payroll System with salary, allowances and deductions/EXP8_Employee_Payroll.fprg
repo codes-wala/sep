@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Employee Payroll System"/>
+        <attribute name="authors" value="Student"/>
+        <attribute name="about" value="Experiment 8: Modular Employee Payroll System with Salary, Allowances, and Deductions"/>
+        <attribute name="saved" value="2026-12-04 05:10:00 AM"/>
+        <attribute name="created" value="U3R1ZGVudDsyMDI2LTEyLTA0OzA1OjEwOjAwIEFNOzEwMDA="/>
+        <attribute name="edited" value="U3R1ZGVudDsyMDI2LTEyLTA0OzA1OjEwOjAwIEFNOzEwMDA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="empName" type="String" array="False" size=""/>
+            <declare name="basicSalary, allowances, grossSalary, deductions, netSalary" type="Real" array="False" size=""/>
+            <output expression="&quot;Enter Employee Name:&quot;" newline="True"/>
+            <input variable="empName"/>
+            <output expression="&quot;Enter Basic Salary:&quot;" newline="True"/>
+            <input variable="basicSalary"/>
+            <assign variable="allowances" expression="CalculateAllowances(basicSalary)"/>
+            <assign variable="grossSalary" expression="basicSalary + allowances"/>
+            <assign variable="deductions" expression="CalculateDeductions(grossSalary)"/>
+            <assign variable="netSalary" expression="grossSalary - deductions"/>
+            <call expression="DisplayPayslip(empName, basicSalary, allowances, grossSalary, deductions, netSalary)"/>
+        </body>
+    </function>
+    <function name="CalculateAllowances" type="Real" variable="totalAllowances">
+        <parameters>
+            <parameter name="basicSalary" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="hra, da, totalAllowances" type="Real" array="False" size=""/>
+            <assign variable="hra" expression="basicSalary * 0.20"/>
+            <assign variable="da" expression="basicSalary * 0.10"/>
+            <assign variable="totalAllowances" expression="hra + da"/>
+        </body>
+    </function>
+    <function name="CalculateDeductions" type="Real" variable="totalDeductions">
+        <parameters>
+            <parameter name="grossSalary" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <declare name="pf, tax, totalDeductions" type="Real" array="False" size=""/>
+            <assign variable="pf" expression="grossSalary * 0.10"/>
+            <if expression="grossSalary &gt; 50000">
+                <then>
+                    <assign variable="tax" expression="grossSalary * 0.10"/>
+                </then>
+                <else>
+                    <assign variable="tax" expression="grossSalary * 0.05"/>
+                </else>
+            </if>
+            <assign variable="totalDeductions" expression="pf + tax"/>
+        </body>
+    </function>
+    <function name="DisplayPayslip" type="None" variable="">
+        <parameters>
+            <parameter name="empName" type="String" array="False"/>
+            <parameter name="basicSalary" type="Real" array="False"/>
+            <parameter name="allowances" type="Real" array="False"/>
+            <parameter name="grossSalary" type="Real" array="False"/>
+            <parameter name="deductions" type="Real" array="False"/>
+            <parameter name="netSalary" type="Real" array="False"/>
+        </parameters>
+        <body>
+            <output expression="&quot;----- EMPLOYEE PAYSLIP -----&quot;" newline="True"/>
+            <output expression="&quot;Employee Name : &quot; &amp; empName" newline="True"/>
+            <output expression="&quot;Basic Salary  : &quot; &amp; basicSalary" newline="True"/>
+            <output expression="&quot;Allowances    : &quot; &amp; allowances" newline="True"/>
+            <output expression="&quot;Gross Salary  : &quot; &amp; grossSalary" newline="True"/>
+            <output expression="&quot;Deductions    : &quot; &amp; deductions" newline="True"/>
+            <output expression="&quot;Net Salary    : &quot; &amp; netSalary" newline="True"/>
+            <output expression="&quot;----------------------------&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
